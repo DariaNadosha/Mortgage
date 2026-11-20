@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .article {
     &__promo {
@@ -8,6 +9,8 @@
             display: flex;
             gap: 80px;
             align-items: flex-start;
+            flex-direction: column;
+            width: 100%;
         }
         &-info {
             display: flex;
@@ -20,10 +23,13 @@
             }
         }
         &-main {
-            margin-top: 252px;
+            width: 100%;
+            max-width: 650px;
+            margin: 180px auto 0 auto;
         }
         &-title {
-            width: 434px;
+            width: 100%;
+            max-width: 434px;
             font-weight: 700;
             font-size: 48px;
             line-height: 60px;
@@ -41,14 +47,88 @@
     &__more {
         padding: 116px 100px 155px 100px;
         &-articles {
-            display: flex;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 24px;
             flex-wrap: wrap;
             margin-top: 35px;
         }
     }
     &__report {
-        width: 650px;
+        width: 100%;
+        max-width: 690px;
+        padding: 0 20px;
         margin: 33px auto 0 auto;
+        box-sizing: border-box;
+        img {
+            max-width: 100%;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .article {
+        &__promo {
+            &-main {
+                margin-top: 120px;
+            }
+        }
+        &__more {
+            padding: 80px 70px 100px 70px;
+            &-articles {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .article {
+        &__promo {
+            &-main {
+                padding: 0;
+                box-sizing: border-box;
+                margin-top: 90px;
+            }
+            &-title {
+                font-size: 36px;
+                line-height: 44px;
+            }
+        }
+        &__more {
+            &-articles {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .article {
+        &__promo {
+            padding: 20px 20px 35px 20px;
+            &-logo img {
+                max-width: 150px;
+            }
+            &-main {
+                padding: 0;
+                margin-top: 60px;
+            }
+            &-title {
+                font-size: 28px;
+                line-height: 36px;
+            }
+        }
+        &__report {
+            padding: 0 20px;
+        }
+        &__more {
+            padding: 60px 20px 70px 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
+        }
     }
 }

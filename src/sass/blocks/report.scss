@@ -1,11 +1,13 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .report {
     &__title.title-h2 {
         text-align: left;
     }
     &__intro {
-        width: 599px;
+        width: 100%;
+        max-width: 599px;
         margin-top: 10px;
         font-weight: 400;
         font-size: 16px;

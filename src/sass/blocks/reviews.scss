@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .reviews {
     padding: 88px 100px 0 100px;
@@ -101,6 +102,138 @@
                     inset: 3px;
                     background: $white;
                 }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .reviews {
+        padding: 60px 20px 0 20px;
+
+        &__wrapper {
+            flex-direction: column;
+            gap: 50px;
+        }
+        &__rating {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            & > div {
+                margin-top: 0;
+            }
+        }
+        &__slider {
+            overflow: hidden;
+            padding-top: 65px;
+            padding-right: 24px;
+            box-sizing: border-box;
+
+            &-track {
+                transform: translateY(-65px);
+                min-width: 0;
+            }
+            &-pagination {
+                left: 50%;
+                transform: translateX(-50%);
+                gap: 28px;
+                top: 90%;
+            }
+        }
+        &__slide {
+            flex: 1 1 50%;
+            min-width: 0;
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    .reviews {
+        &__slider {
+            padding-top: 40px;
+
+            &-track {
+                transform: translateY(-90px);
+            }
+            &-pagination {
+                top: 85%;
+            }
+        }
+        &__slide {
+            flex: 0 0 100%;
+            &:not(:first-child) {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .reviews {
+        &__rating {
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+        &__slider {
+            padding: 30px 40px 30px 40px;
+
+            &::before {
+                height: 75%;
+            }
+            &-controls {
+                display: none;
+            }
+            &-track {
+                transform: translateY(-15px);
+                width: 100%;
+            }
+            &-slide {
+                flex: 0 0 100%;
+                &:not(:first-child) {
+                    display: none;
+                }
+            }
+            &-pagination {
+                left: auto;
+                right: 20px;
+                bottom: 24px;
+                transform: none;
+                flex-direction: column;
+                gap: 10px;
+            }
+            &-dot {
+                width: 10px;
+                height: 10px;
+                &--active {
+                    width: 14px;
+                    height: 14px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .reviews {
+        padding: 60px 10px 0 10px;
+
+        &__title.title-h2 {
+            font-size: 30px;
+            line-height: 36px;
+        }
+        &__subtitle {
+            margin-top: 16px;
+            font-size: 16px;
+        }
+        &__wrapper {
+            gap: 35px;
+        }
+        &__slider {
+            padding: 20px;
+            &-pagination {
+                right: 14px;
+                bottom: 20px;
+                gap: 8px;
             }
         }
     }

@@ -1,11 +1,12 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .resource {
-    padding: 24px 24px 18px 32px;
+    padding: 24px;
     margin-top: 20px;
     border: 1px solid #eaeaea;
     border-radius: 4px;
-    width: 397px;
+    width: 100%;
     cursor: pointer;
     background-color: $white;
     flex-shrink: 0;
@@ -13,15 +14,20 @@
     &__info {
         display: flex;
         flex-direction: row;
-        gap: 20px;
+        gap: 16px;
     }
     &__image {
         width: 96px;
         height: 120px;
         object-fit: cover;
     }
+    &__text {
+        min-width: 0;
+        flex: 1 1 auto;
+    }
     &__title {
-        width: 181px;
+        width: 100%;
+        max-width: 100%;
         margin-top: 17px;
         font-weight: 700;
         font-size: 20px;
@@ -29,6 +35,9 @@
     }
     &__divider {
         margin: 24px 0 0 0;
+        &.divider__333 {
+            width: 100%;
+        }
     }
     &__button {
         position: relative;
@@ -41,7 +50,7 @@
             visibility: hidden;
         }
 
-        &:hover {
+        @include hover {
             width: 160px;
             border-radius: 30px;
             &::before {
@@ -74,6 +83,63 @@
             z-index: 1;
             pointer-events: none;
             animation: pulse-wave 1.2s ease-out infinite;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .resource {
+        margin-top: 0;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        &__info {
+            gap: 16px;
+        }
+        &__text {
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+        &__title {
+            width: 100%;
+            max-width: 100%;
+            margin-top: 12px;
+            font-size: 18px;
+            line-height: 1.3;
+        }
+        &__divider {
+            &.divider__333 {
+                width: 100%;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+}
+
+@media (max-width: 576px) {
+    .resource {
+        &__button {
+            @include hover {
+                width: 60px;
+                border-radius: 50%;
+                &::before {
+                    border-radius: 50%;
+                }
+                .resource__button-eye {
+                    visibility: visible;
+                }
+                .resource__button-download,
+                .resource__button-arrow {
+                    display: none;
+                    visibility: hidden;
+                }
+            }
         }
     }
 }

@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .knowledge {
     padding: 130px 100px 96px 100px;
@@ -10,7 +11,6 @@
         margin: 0 auto;
     }
     &__education {
-        flex-shrink: 0;
         &-header {
             display: flex;
             flex-direction: row;
@@ -58,11 +58,12 @@
                             opacity: 0.5;
                         }
                         &__divider {
-                            width: 608px;
+                            width: 100%;
+                            max-width: 608px;
                             opacity: 0.2;
                             background-color: #fff;
                         }
-                        &:hover {
+                        @include hover {
                             box-shadow: none;
                         }
                     }
@@ -70,17 +71,52 @@
             }
         }
     }
-    &__resource {
-        width: 37%;
+    &__resources {
+        width: 32%;
+        max-width: 397px;
         flex-shrink: 0;
-        &-item {
-            text-decoration: none;
-            &:first-child {
-                .resource__image {
-                    content: url(/src/img/guide.jpg);
-                    object-fit: cover;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .knowledge {
+        padding: 60px 20px 70px 20px;
+        &__wrapper {
+            flex-direction: column;
+            gap: 50px;
+        }
+        &__education {
+            width: 100%;
+        }
+        &__resources {
+            width: 100%;
+            max-width: 100%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .knowledge {
+        &__education-articles {
+            grid-template-columns: minmax(0, 1fr);
+            grid-auto-rows: auto;
+            a {
+                min-width: 0;
+                &:first-child {
+                    grid-column: span 1;
                 }
             }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .knowledge {
+        padding: 60px 10px 60px 10px;
+
+        .education-title.title-h2 {
+            font-size: 30px;
+            line-height: 36px;
         }
     }
 }

@@ -1,26 +1,94 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .cta {
     padding: 147px 100px 96px 100px;
     display: flex;
     justify-content: space-between;
-    gap: 64px;
+    gap: 40px;
+    &__content {
+        min-width: 0;
+    }
     &__title.title-h2 {
         text-align: left;
         margin-top: 36px;
     }
     &__text {
         margin-top: 5px;
-        width: 422px;
+        width: 100%;
+        max-width: 422px;
     }
     &__divider {
         margin-top: 135px;
+        &.divider__486 {
+            width: 100%;
+            max-width: 486px;
+        }
     }
     &__btn {
         svg {
             position: absolute;
             right: 30px;
             top: 21px;
+        }
+    }
+    &__buttons {
+        .btn,
+        .btn-blue {
+            white-space: nowrap;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .cta {
+        padding: 80px 70px 80px 70px;
+        flex-direction: column;
+        gap: 40px;
+
+        &__title.title-h2 {
+            margin-top: 0;
+        }
+        &__text {
+            width: 100%;
+            max-width: 540px;
+            margin-top: 16px;
+        }
+        &__divider {
+            margin-top: 40px;
+            &.divider__486 {
+                width: 100%;
+                max-width: 486px;
+                margin-left: 0;
+            }
+        }
+        &__img {
+            width: 100%;
+            img {
+                width: 100%;
+                height: 400px;
+                object-fit: cover;
+                border-radius: 4px;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .cta {
+        padding: 60px 20px 60px 20px;
+        gap: 30px;
+
+        &__title.title-h2 {
+            font-size: 30px;
+            line-height: 36px;
+        }
+        &__img img {
+            height: 260px;
+        }
+        &__buttons {
+            display: flex;
+            flex-direction: column;
         }
     }
 }

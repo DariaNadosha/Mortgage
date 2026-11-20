@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .step-card {
     padding: 28px 72px 44px 38px;
@@ -10,7 +11,7 @@
         background-color 0.3s ease,
         transform 0.3s ease;
     transform: translateX(0);
-    &:hover {
+    @include hover {
         background-color: $blue;
         transform: translateX(16px);
         .step-card__number {
@@ -37,5 +38,26 @@
     }
     &__text {
         margin-top: 18px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .step-card {
+        width: 100%;
+        padding: 24px 20px 30px 20px;
+        box-sizing: border-box;
+
+        @include hover {
+            transform: translateY(-8px);
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .step-card {
+        padding: 24px 25px;
+        @include hover {
+            transform: translateX(8px);
+        }
     }
 }

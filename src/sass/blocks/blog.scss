@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .blog {
     &__promo {
@@ -26,22 +27,11 @@
     }
     &__resources {
         padding: 93px 100px 0 100px;
-        .title-h2 {
-            text-align: left;
-        }
-        &-grid {
+        .resources-items {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 25px;
             grid-auto-rows: minmax(266px, auto);
-        }
-        &-item {
-            &:first-child {
-                .resource__image {
-                    content: url(/src/img/guide.jpg);
-                    object-fit: cover;
-                }
-            }
         }
     }
     &__education {
@@ -68,7 +58,7 @@
                     width: 100%;
                     background: url(/src/img/article-large.jpg) center / cover
                         no-repeat;
-                    &:hover {
+                    @include hover {
                         box-shadow: none;
                     }
                     .article {
@@ -76,7 +66,7 @@
                         max-width: 100%;
                         background-color: transparent;
                         border: 1px solid rgba(254, 254, 254, 0.2);
-                        &:hover {
+                        @include hover {
                             background-color: transparent;
                             box-shadow: none;
                         }
@@ -95,6 +85,106 @@
                         }
                     }
                 }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .blog {
+        &__video {
+            padding: 48px 70px 0 70px;
+            &-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px;
+            }
+        }
+        &__resources {
+            padding: 70px 70px 0 70px;
+            .resources-items {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-auto-rows: auto;
+                gap: 24px;
+            }
+        }
+        &__education {
+            padding: 70px 70px 80px 70px;
+            &-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px;
+
+                .blog__article {
+                    &--left,
+                    &--right {
+                        grid-column: auto;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .blog {
+        &__video {
+            &-grid {
+                grid-template-columns: minmax(0, 1fr);
+                grid-auto-rows: 260px;
+                gap: 20px;
+            }
+        }
+        &__resources {
+            .resources-items {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+        }
+        &__education {
+            &-grid {
+                grid-template-columns: minmax(0, 1fr);
+                grid-auto-rows: auto;
+                gap: 20px;
+
+                .blog__article {
+                    &--left,
+                    &--right {
+                        grid-column: auto;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .blog {
+        &__promo {
+            padding: 20px 20px 0 20px;
+            &-info {
+                gap: 16px;
+            }
+            &-logo img {
+                max-width: 150px;
+            }
+        }
+        &__video {
+            padding: 40px 20px 0 20px;
+            &-grid {
+                grid-auto-rows: 220px;
+            }
+        }
+        &__resources {
+            padding: 50px 20px 0 20px;
+            .resources-title.title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
+        }
+        &__education {
+            padding: 50px 20px 60px 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
             }
         }
     }

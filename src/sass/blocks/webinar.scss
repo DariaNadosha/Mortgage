@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .webinar {
     &__promo {
@@ -42,11 +43,13 @@
         }
         &-text {
             margin-top: 30px;
-            width: 478px;
+            width: 100%;
+            max-width: 478px;
         }
         &-form {
             margin-top: 30px;
             display: flex;
+            max-width: 100%;
         }
         &-button {
             margin-left: -10px;
@@ -59,6 +62,9 @@
         }
         &-input {
             padding: 16px 172px 16px 19px;
+            width: 100%;
+            max-width: 300px;
+            min-width: 0;
             font-weight: 300;
             font-size: 16px;
             color: $black;
@@ -95,16 +101,133 @@
             padding-top: 30px;
             max-width: 996px;
             margin: 0 auto;
+            .card:not(.card--horizontal) {
+                display: none;
+                .card__skills,
+                .card__divider,
+                .card__items {
+                    display: none;
+                }
+            }
         }
     }
     &__features {
         margin-top: 105px;
         &-items {
             display: flex;
-            width: 905px;
+            justify-content: center;
+            width: 100%;
+            max-width: 905px;
             margin: 30px auto 0 auto;
             gap: 38px;
             flex-wrap: wrap;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .webinar {
+        &__promo {
+            padding: 24px 70px 45px 70px;
+            background-size: 100% 320px;
+            background-position: bottom;
+
+            &-wrapper {
+                flex-direction: column;
+                gap: 45px;
+            }
+            &-preview {
+                margin-left: 0;
+                margin-top: 45px;
+            }
+            &-text {
+                max-width: 560px;
+            }
+            &-video {
+                margin: 0 auto;
+                max-width: 680px;
+            }
+        }
+        &__features {
+            margin-top: 70px;
+            padding: 0 70px;
+            &-items {
+                gap: 30px;
+            }
+        }
+
+        &__speaker {
+            padding: 80px 70px 0 70px;
+            &-card {
+                .card--horizontal {
+                    display: none;
+                }
+                .card:not(.card--horizontal) {
+                    display: block;
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .webinar {
+        &__promo {
+            padding: 20px 20px 35px 20px;
+            background-size: 100% 180px;
+
+            &-logo img {
+                max-width: 150px;
+            }
+            &-preview {
+                margin-top: 30px;
+            }
+            &-title {
+                font-size: 30px;
+                line-height: 36px;
+            }
+            &-text {
+                margin-top: 20px;
+            }
+            &-form {
+                flex-direction: column;
+                gap: 12px;
+            }
+            &-input {
+                width: 100%;
+                max-width: 100%;
+                padding: 15px 16px;
+            }
+            &-button {
+                margin-left: 0;
+                &.btn-blue {
+                    width: 100%;
+                    height: 50px;
+                }
+            }
+            &-play {
+                .webinar__promo-timing {
+                    display: none;
+                }
+            }
+        }
+
+        &__features {
+            margin-top: 60px;
+            padding: 0 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
+        }
+
+        &__speaker {
+            padding: 60px 20px 0 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
         }
     }
 }

@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .promo {
     position: relative;
@@ -24,8 +25,11 @@
     }
     &__wrapper {
         display: grid;
-        grid-template-columns: 586px 1fr;
-        column-gap: 50px;
+        grid-template-columns: minmax(35%, 586px) 1fr;
+        column-gap: 3.5%;
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
     }
     &__cat {
         display: block;
@@ -35,6 +39,7 @@
     }
     &__content {
         padding-top: 40px;
+        padding-right: 20px;
     }
     &__title {
         max-width: 580px;
@@ -49,7 +54,7 @@
     }
     &__text {
         margin-top: 30px;
-        width: 422px;
+        max-width: 422px;
     }
     &__divider {
         margin-top: 145px;
@@ -58,6 +63,7 @@
     &__cta {
         margin-top: 33px;
         display: flex;
+        flex-wrap: wrap;
         justify-content: flex-start;
         align-items: center;
         &-text {
@@ -99,6 +105,110 @@
             font-weight: 400;
             font-size: 13px;
             color: $white;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .promo {
+        &__wrapper {
+            grid-template-columns: minmax(0, 1fr);
+            row-gap: 40px;
+            column-gap: 0;
+        }
+        &__media {
+            width: 100%;
+            height: 560px;
+        }
+        &__content {
+            padding: 0 65px;
+            box-sizing: border-box;
+        }
+        &__title {
+            margin-top: 20px;
+            max-width: 100%;
+            font-size: 40px;
+        }
+        &__text {
+            max-width: 540px;
+        }
+        &__divider.divider__703 {
+            width: 100%;
+            max-width: 550px;
+            margin-top: 50px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .promo {
+        &__media {
+            height: 480px;
+        }
+        &__video {
+            left: 50px;
+        }
+        &__content {
+            padding: 0 50px;
+        }
+        &__title {
+            font-size: 32px;
+            line-height: 32px;
+        }
+        &__divider.divider__703 {
+            width: 100%;
+            max-width: 400px;
+            margin-top: 40px;
+        }
+        &__cta {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 30px;
+            &-text {
+                max-width: 100%;
+                margin-right: 0;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .promo {
+        &__wrapper {
+            row-gap: 30px;
+        }
+        &__media {
+            height: 420px;
+        }
+        &__video {
+            left: 40px;
+            &-title {
+                width: auto;
+                max-width: 240px;
+                font-size: 16px;
+            }
+        }
+        &__content {
+            padding: 0 40px;
+        }
+        &__title {
+            font-size: 30px;
+            line-height: 30px;
+        }
+        &__text {
+            margin-top: 20px;
+        }
+        &__divider.divider__703 {
+            width: 100%;
+            max-width: 300px;
+            margin-top: 30px;
+        }
+        &__buttons.cta__buttons {
+            flex-wrap: wrap;
+            width: 181px;
+            svg {
+                display: none;
+            }
         }
     }
 }

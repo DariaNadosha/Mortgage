@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .rating__card {
     display: flex;
@@ -60,6 +61,42 @@
         }
         &-fill.rating-4-5 {
             height: 90%;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .rating__card {
+        width: 100%;
+        box-sizing: border-box;
+
+        &-body {
+            width: auto;
+            flex-grow: 1;
+        }
+        &-stars {
+            width: 44px;
+            flex-grow: 0;
+            flex-shrink: 0;
+        }
+        &__divider {
+            &.divider__196 {
+                width: 100%;
+                max-width: 196px;
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .rating__card {
+        &-body {
+            padding: 18px 16px;
+        }
+        &-stars {
+            width: 44px;
+            flex-grow: 0;
+            flex-shrink: 0;
         }
     }
 }

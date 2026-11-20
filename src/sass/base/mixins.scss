@@ -24,3 +24,11 @@
     border: none;
     height: 1px;
 }
+
+@mixin hover {
+    @media (hover: hover) and (pointer: fine) {
+        &:hover {
+            @content;
+        }
+    }
+}

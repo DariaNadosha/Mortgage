@@ -83,7 +83,8 @@
             <div class="ebook__author-card">
                 <%-include('./src/templates/card.html', { modifier:
                 'card--horizontal', imageSrc: '/src/img/justin-horizontal.png'
-                }) %>
+                }) %> <%-include('./src/templates/card.html', { modifier: '',
+                imageSrc: '/src/img/justin.png' }) %>
             </div>
         </section>
         <%- include('./src/templates/cta.html') %>

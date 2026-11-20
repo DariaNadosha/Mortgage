@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
 
 .ebook {
     &__promo {
@@ -21,12 +22,14 @@
         }
         &-main {
             display: flex;
-            gap: 90px;
+            justify-content: space-between;
+            width: 690px;
             margin-top: 252px;
             align-items: flex-end;
         }
         &-title {
-            width: 434px;
+            width: 100%;
+            max-width: 434px;
             font-weight: 700;
             font-size: 48px;
             line-height: 60px;
@@ -62,12 +65,18 @@
         padding: 30px 100px 0 11px;
         &-wrapper {
             display: flex;
+            align-items: flex-start;
         }
         &-info {
-            margin-left: -26px;
+            margin-left: -30px;
+            width: 690px;
+            flex-shrink: 0;
         }
         &-img {
             margin-top: -340px;
+            width: auto;
+            max-width: calc(100% - 650px);
+            height: auto;
         }
         &-text {
             margin-top: 23px;
@@ -98,7 +107,9 @@
     &__report {
         &-items {
             display: flex;
-            width: 905px;
+            justify-content: center;
+            width: 100%;
+            max-width: 905px;
             margin: 30px auto 0 auto;
             gap: 38px;
             flex-wrap: wrap;
@@ -110,6 +121,210 @@
             padding-top: 30px;
             max-width: 996px;
             margin: 0 auto;
+            .card:not(.card--horizontal) {
+                display: none;
+
+                .card__skills,
+                .card__divider,
+                .card__items {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .ebook {
+        &__promo {
+            padding: 24px 70px 45px 70px;
+            &-wrapper {
+                flex-direction: column;
+                gap: 50px;
+            }
+            &-main {
+                margin-top: 0;
+                width: 100%;
+                justify-content: space-between;
+                gap: 30px;
+            }
+        }
+        &__about {
+            padding: 50px 70px 0 70px;
+            &-wrapper {
+                justify-content: space-between;
+                max-width: 750px;
+                margin: 0 auto;
+            }
+            &-img {
+                margin-top: -40px;
+                margin-left: -28px;
+                max-width: none;
+                width: 260px;
+                flex-shrink: 0;
+            }
+            &-info {
+                padding: 0 10px 0 10px;
+                width: auto;
+            }
+            &-input {
+                width: 100%;
+                max-width: 280px;
+            }
+            &-text {
+                width: 400px;
+            }
+            &-title {
+                display: inline;
+            }
+            &-form {
+                width: fit-content;
+            }
+        }
+
+        &__report {
+            padding: 70px 70px 0 70px;
+            &-items {
+                gap: 30px;
+            }
+        }
+
+        &__author {
+            padding: 80px 70px 0 70px;
+            &-card {
+                .card--horizontal {
+                    display: none;
+                }
+
+                .card:not(.card--horizontal) {
+                    display: block;
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .ebook {
+        &__promo {
+            &-main {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 24px;
+            }
+            &-title {
+                font-size: 36px;
+                line-height: 44px;
+            }
+        }
+
+        &__about {
+            &-wrapper {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 35px;
+            }
+            &-img {
+                width: 300px;
+                margin: 0 auto;
+            }
+            &-info {
+                margin: 0 auto;
+            }
+            &-text {
+                max-width: 100%;
+            }
+        }
+        &__author-card {
+            .card--horizontal {
+                flex-direction: column;
+                width: 100%;
+                max-width: 380px;
+                margin: 0 auto;
+
+                .card__deals,
+                .card__skills,
+                .card__footer {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .ebook {
+        &__promo {
+            padding: 20px 20px 35px 20px;
+            &-wrapper {
+                gap: 35px;
+            }
+            &-logo img {
+                max-width: 150px;
+            }
+            &-title {
+                font-size: 28px;
+                line-height: 36px;
+            }
+        }
+
+        &__about {
+            padding: 40px 20px 0 20px;
+            &-button.btn-blue {
+                padding: 0 15px;
+                font-size: 12px;
+            }
+            &-input {
+                width: 100%;
+                max-width: 100%;
+                padding: 15px 16px;
+                box-sizing: border-box;
+            }
+            &-info {
+                text-align: center;
+            }
+            &-text {
+                width: 100%;
+                max-width: 300px;
+                padding: 0;
+                margin: 18px auto 0 auto;
+                box-sizing: border-box;
+            }
+            &-form {
+                flex-direction: column;
+                gap: 12px;
+                margin: 28px auto 0 auto;
+            }
+            &-button.btn-blue {
+                margin-left: 0;
+                width: 100%;
+                height: 50px;
+                font-size: 16px;
+                white-space: nowrap;
+            }
+            &-img {
+                display: block;
+                margin: 0 auto;
+                width: 210px;
+                max-width: 100%;
+            }
+        }
+
+        &__report {
+            padding: 60px 20px 0 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
+        }
+
+        &__author {
+            padding: 60px 20px 0 20px;
+            .title-h2 {
+                font-size: 30px;
+                line-height: 36px;
+            }
         }
     }
 }
