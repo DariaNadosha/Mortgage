@@ -51,6 +51,17 @@
         border-radius: 4px 48px 4px 4px;
         background: $white;
         box-shadow: 0 27px 58px 0 rgba(25, 78, 96, 0.14);
+        opacity: 0;
+        transform: translateX(-120px);
+        pointer-events: none;
+        transition:
+            opacity 0.6s ease,
+            transform 0.6s ease;
+        &.is-visible {
+            opacity: 1;
+            transform: translateX(0);
+            pointer-events: auto;
+        }
         &-body {
             display: flex;
             justify-content: space-between;

@@ -8,7 +8,7 @@
                 <div class="ebook__promo-info">
                     <%-include('./src/templates/menu.html') %>
                     <a
-                        href="#"
+                        href="index.html"
                         class="ebook__promo-logo"
                     >
                         <img
@@ -26,8 +26,8 @@
                     </div>
 
                     <div class="ebook__promo-download">
-                        <a href="#">PDF</a>
-                        <a href="#">ePUB</a>
+                        <div>PDF</div>
+                        <div>ePUB</div>
                     </div>
                 </div>
             </div>
@@ -47,24 +47,8 @@
                         the more preparation you do upfront, the smoother your
                         journey will be.
                     </div>
-                    <form
-                        action="#"
-                        method="post"
-                        class="ebook__about-form"
-                    >
-                        <input
-                            type="text"
-                            class="ebook__about-input"
-                            placeholder="Your Email"
-                            required
-                        />
-                        <button
-                            type="submit"
-                            class="btn-blue ebook__about-button"
-                        >
-                            Get the eBook
-                        </button>
-                    </form>
+                    <%- include('./src/templates/email-form.html', { extraClass:
+                    'ebook__about-form', buttonText: 'Get the eBook' }) %>
                 </div>
             </div>
         </section>

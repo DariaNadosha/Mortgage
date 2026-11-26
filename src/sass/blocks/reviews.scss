@@ -2,12 +2,13 @@
 @use "/src/sass/base/mixins.scss" as *;
 
 .reviews {
-    padding: 88px 100px 0 100px;
+    padding: 88px 0 0 100px;
+    overflow-x: clip;
     &__wrapper {
         display: flex;
         flex-direction: row;
         gap: 34px;
-        margin-top: 30px;
+        align-items: flex-end;
     }
     &__title.title-h2 {
         text-align: left;
@@ -23,6 +24,7 @@
         align-items: flex-end;
         position: relative;
         width: 100%;
+        overflow: hidden;
         &::before {
             content: "";
             position: absolute;
@@ -62,6 +64,9 @@
                 stroke: #196884;
             }
         }
+        &__slide {
+            scroll-snap-align: start;
+        }
         &-track {
             display: flex;
             gap: 24px;
@@ -69,6 +74,22 @@
             align-items: flex-end;
             transform: translateY(-100px);
             margin-top: 0;
+            &::after {
+                content: "";
+                flex: 0 0 500px;
+            }
+        }
+        &-viewport {
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+            &::-webkit-scrollbar {
+                display: none;
+            }
+            flex-grow: 1;
+            min-width: 0;
+            padding-top: 100px;
         }
         &-pagination {
             position: absolute;
@@ -94,6 +115,11 @@
                 border-radius: 50%;
                 background: $blue;
             }
+            &::after {
+                content: "";
+                position: absolute;
+                inset: -10px;
+            }
             &--active {
                 height: 20px;
                 width: 20px;
@@ -113,15 +139,21 @@
 
         &__wrapper {
             flex-direction: column;
+            align-items: stretch;
             gap: 50px;
         }
         &__rating {
+            width: 100%;
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 24px;
             & > div {
                 margin-top: 0;
             }
+        }
+        &__subtitle {
+            grid-column: 1 / -1;
+            margin-top: 0;
         }
         &__slider {
             overflow: hidden;
@@ -132,6 +164,18 @@
             &-track {
                 transform: translateY(-65px);
                 min-width: 0;
+                overflow: visible;
+                &::after {
+                    content: none;
+                }
+                & > * {
+                    flex: 0 0 100%;
+                    min-width: 0;
+                }
+            }
+            &__slide {
+                flex: 0 0 100%;
+                min-width: 0;
             }
             &-pagination {
                 left: 50%;
@@ -139,10 +183,6 @@
                 gap: 28px;
                 top: 90%;
             }
-        }
-        &__slide {
-            flex: 1 1 50%;
-            min-width: 0;
         }
     }
 }
@@ -161,9 +201,6 @@
         }
         &__slide {
             flex: 0 0 100%;
-            &:not(:first-child) {
-                display: none;
-            }
         }
     }
 }
@@ -189,9 +226,6 @@
             }
             &-slide {
                 flex: 0 0 100%;
-                &:not(:first-child) {
-                    display: none;
-                }
             }
             &-pagination {
                 left: auto;

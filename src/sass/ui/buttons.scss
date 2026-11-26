@@ -45,6 +45,16 @@
         &::before {
             background: $blue;
         }
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background-color: $blue;
+            z-index: 1;
+            pointer-events: none;
+            animation: pulse-wave 1.2s ease-out infinite;
+        }
     }
     &--white {
         background: rgba(#fff, 0.4);
@@ -53,6 +63,16 @@
         }
         svg path {
             fill: $blue;
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background-color: $white;
+            z-index: 1;
+            pointer-events: none;
+            animation: pulse-wave 1.2s ease-out infinite;
         }
     }
 }

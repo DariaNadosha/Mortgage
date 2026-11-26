@@ -45,7 +45,9 @@
             grid-template-columns: repeat(3, 1fr);
             gap: 24px;
             grid-auto-rows: minmax(342px, auto);
-
+            a {
+                text-decoration: none;
+            }
             .blog__article {
                 width: 100%;
                 &--left {

@@ -4,10 +4,16 @@ import { defineConfig } from "vite";
 import { ViteImageOptimizer } from "vite-plugin-image-optimizer";
 import { ViteEjsPlugin } from "vite-plugin-ejs";
 import FullReload from "vite-plugin-full-reload";
+import autoprefixer from "autoprefixer";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+    css: {
+        postcss: {
+            plugins: [autoprefixer()],
+        },
+    },
     plugins: [
         ViteImageOptimizer({
             includePublic: true,

@@ -8,7 +8,7 @@
                     <div class="webinar__promo-info">
                         <%-include('./src/templates/menu.html') %>
                         <a
-                            href="#"
+                            href="index.html"
                             class="webinar__promo-logo"
                         >
                             <img
@@ -26,24 +26,9 @@
                             during this process, but the more preparation you do
                             upfront, the smoother your journey will be.
                         </div>
-                        <form
-                            action="#"
-                            method="post"
-                            class="webinar__promo-form"
-                        >
-                            <input
-                                type="text"
-                                class="webinar__promo-input"
-                                placeholder="Your Email"
-                                required
-                            />
-                            <button
-                                type="submit"
-                                class="btn-blue webinar__promo-button"
-                            >
-                                Get the webinar
-                            </button>
-                        </form>
+                        <%- include('./src/templates/email-form.html',
+                        {extraClass: 'webinar__promo-form', buttonText: `Get the
+                        webinar`}) %>
                     </div>
                 </div>
                 <div class="webinar__promo-video">
@@ -53,7 +38,12 @@
                         class="promo__webinar-img"
                     />
                     <div class="webinar__promo-play">
-                        <a class="btn-play btn-play--blue">
+                        <a
+                            class="btn-play btn-play--blue"
+                            href="https://youtube.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
                             <svg
                                 width="11"
                                 height="16"
@@ -84,7 +74,10 @@
                 </div>
             </div>
         </section>
-        <section class="webinar__speaker">
+        <section
+            class="webinar__speaker"
+            data-author="scott"
+        >
             <h2 class="title-h2">About speaker</h2>
             <div class="webinar__speaker-card">
                 <%-include('./src/templates/card.html', { modifier:

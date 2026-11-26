@@ -4,7 +4,7 @@
 .article {
     &__promo {
         padding: 24px 24px 47px 24px;
-        background: url(/src/img/ebook-promo-bg.jpg) center / cover no-repeat;
+        background: url(/src/img/article-promo-bg.jpg) center / cover no-repeat;
         &-wrapper {
             display: flex;
             gap: 80px;
@@ -52,6 +52,9 @@
             gap: 24px;
             flex-wrap: wrap;
             margin-top: 35px;
+        }
+        a {
+            text-decoration: none;
         }
     }
     &__report {

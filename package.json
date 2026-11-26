@@ -12,6 +12,7 @@
         "preview": "vite preview"
     },
     "devDependencies": {
+        "autoprefixer": "^10.7.0",
         "ejs": "^6.0.1",
         "postcss-pxtorem": "^6.1.0",
         "sass": "^1.101.0",

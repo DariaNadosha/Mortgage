@@ -11,10 +11,29 @@
         background-color 0.3s ease,
         transform 0.3s ease;
     transform: translateX(0);
-    @include hover {
+    // @include hover {
+    //     background-color: $blue;
+    //     transform: translateX(16px);
+    //     .pretitle {
+    //         color: $white;
+    //         opacity: 0.5;
+    //     }
+    //     .step-card__title {
+    //         color: $white;
+    //     }
+    //     .step-card__divider {
+    //         background-color: $white;
+    //         opacity: 0.2;
+    //     }
+    //     .step-card__text {
+    //         color: $white;
+    //         opacity: 0.7;
+    //     }
+    // }
+    &--active {
         background-color: $blue;
         transform: translateX(16px);
-        .step-card__number {
+        .pretitle {
             color: $white;
             opacity: 0.5;
         }
@@ -30,6 +49,7 @@
             opacity: 0.7;
         }
     }
+
     &__title {
         margin-top: 6px;
     }
