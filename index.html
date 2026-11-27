@@ -2,275 +2,286 @@
 <html lang="en">
     <%-include('./src/templates/head.html') %>
     <body>
-        <section class="promo">
-            <div class="promo__wrapper">
-                <div class="promo__media">
-                    <div class="promo__menu-close">
-                        <%-include('./src/templates/menu.html') %>
-                    </div>
-                    <img
-                        src="/src/img/bg-promo.jpg"
-                        alt="cat"
-                        class="promo__cat"
-                    />
-                    <div class="promo__video">
-                        <div class="promo__video-title">
-                            Why a mortgage is so much more than just a rate?
+        <main>
+            <section class="promo">
+                <div class="promo__wrapper">
+                    <div class="promo__media">
+                        <div class="promo__menu-close">
+                            <%-include('./src/templates/menu.html') %>
                         </div>
-                        <div class="promo__video-wrapper">
-                            <a
-                                class="btn-play btn-play--blue"
-                                href="https://youtube.com"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <svg
-                                    width="11"
-                                    height="16"
-                                    viewBox="0 0 11 16"
-                                    fill="none"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                >
-                                    <path
-                                        d="M11 8L0 16V0L11 8Z"
-                                        fill="white"
-                                    />
-                                </svg>
-                            </a>
-                            <time class="promo__video-timing">0:34</time>
-                        </div>
-                    </div>
-                </div>
-                <div class="promo__content">
-                    <a
-                        href="#"
-                        class="promo__logo"
-                    >
                         <img
-                            src="/src/img/logo/logo-promo.svg"
-                            alt="logo"
+                            src="/src/img/bg-promo.jpg"
+                            alt="cat"
+                            class="promo__cat"
                         />
-                    </a>
-                    <h1 class="promo__title">
-                        Finding a mortgage is so
-                        <span>much more</span>
-                        than
-                        <span>just a rate</span>
-                    </h1>
-                    <p class="text promo__text">
-                        Rates change, but every mortgage journey starts with a
-                        relationship. (Pssst...it’s not just about clicking a
-                        button)
-                    </p>
-                    <hr class="divider divider__703 promo__divider" />
-                    <div class="promo__cta">
-                        <div class="promo__cta-text">
-                            Let us help you create your mortgage journey
-                        </div>
-                        <div class="promo__buttons cta__buttons">
-                            <%-include('./src/templates/cta-buttons.html') %>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section
-            class="team"
-            id="teachers"
-        >
-            <h2 class="title-h2 team__title">
-                Getting a mortgage funded takes a village.
-            </h2>
-            <h3 class="team__subtitle">
-                Well, not quite a village, but two of the villages best lending
-                heroes!
-            </h3>
-
-            <div class="team__cards"></div>
-        </section>
-        <section
-            class="journey"
-            id="journey"
-        >
-            <h2 class="title-h2 journey__title">
-                Your mortgage journey is a story...
-            </h2>
-            <h3 class="journey__subtitle">
-                It’s not just about clicking a button.
-            </h3>
-            <div class="journey__wrapper">
-                <div class="journey__timeline">
-                    <%-include('./src/templates/timeline.html') %>
-                </div>
-                <div class="journey__steps">
-                    <%-include('./src/templates/step-card.html') %>
-                    <%-include('./src/templates/step-card.html') %>
-                    <%-include('./src/templates/step-card.html') %>
-                </div>
-                <div class="journey__video">
-                    <div class="journey__video-item">
-                        <%- include('./src/templates/video.html') %>
-                    </div>
-                    <div class="journey__video-item">
-                        <%- include('./src/templates/video.html') %>
-                    </div>
-                    <div class="journey__video-item">
-                        <%- include('./src/templates/video.html') %>
-                    </div>
-                </div>
-            </div>
-            <div class="journey__widget">
-                <div class="journey__widget-body">
-                    <div class="journey__widget-content">
-                        <img
-                            src="/src/img/icons/right-quote.svg"
-                            alt="right-quote"
-                            class="journey__widget-icon"
-                        />
-                        <blockquote class="journey__widget-text">
-                            A mortgage isn't just about a rate. It's about
-                            building a strategy to help you leverage your
-                            wealth.
-                        </blockquote>
-                    </div>
-                    <div class="journey__widget-author">
-                        <img
-                            src="/src/img/justin-widget.png"
-                            alt="Justin - Mortgage Expert"
-                            class="journey__widget-photo"
-                        />
-                        <div class="journey__widget-name">Justin</div>
-                    </div>
-                </div>
-
-                <hr class="divider divider__277 journey__divider" />
-
-                <div class="journey__widget-action">
-                    <div class="journey__widget-question">Have a question?</div>
-                    <button
-                        type="button"
-                        class="journey__widget-btn btn-blue"
-                    >
-                        Let’s talk
-                    </button>
-                </div>
-            </div>
-        </section>
-
-        <section
-            class="reviews"
-            id="customers"
-        >
-            <h2 class="title-h2 reviews__title">What our customers say</h2>
-
-            <div class="reviews__wrapper">
-                <div class="reviews__rating">
-                    <h3 class="reviews__subtitle">
-                        Truly reviews from our clients
-                    </h3>
-                </div>
-                <div class="reviews__slider">
-                    <div class="reviews__slider-controls">
-                        <div class="reviews__slider-counter">
-                            01
-                            <span>/10</span>
-                        </div>
-
-                        <div class="reviews__slider-nav">
-                            <a
-                                class="reviews__slider-btn reviews__slider-btn--prev btn-play btn-play--white"
-                            >
-                                <svg
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 16 16"
-                                    fill="none"
-                                    xmlns="http://www.w3.org/2000/svg"
+                        <div class="promo__video">
+                            <div class="promo__video-title">
+                                Why a mortgage is so much more than just a rate?
+                            </div>
+                            <div class="promo__video-wrapper">
+                                <a
+                                    class="btn-play btn-play--blue"
+                                    href="https://youtube.com"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Watch video"
                                 >
-                                    <path
-                                        d="M15 8L1 8"
-                                        stroke="#196884"
-                                        stroke-width="2"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    />
-                                    <path
-                                        d="M8 15L1 8L8 1"
-                                        stroke="#196884"
-                                        stroke-width="2"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    />
-                                </svg>
-                            </a>
-                            <a
-                                class="reviews__slider-btn reviews__slider-btn--next btn-play btn-play--white"
-                            >
-                                <svg
-                                    width="16"
-                                    height="16"
-                                    viewBox="0 0 16 16"
-                                    fill="none"
-                                    xmlns="http://www.w3.org/2000/svg"
-                                >
-                                    <path
-                                        d="M1 8H15"
-                                        stroke="#196884"
-                                        stroke-width="2"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    />
-                                    <path
-                                        d="M8 1L15 8L8 15"
-                                        stroke="#196884"
-                                        stroke-width="2"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                    />
-                                </svg>
-                            </a>
+                                    <svg
+                                        width="11"
+                                        height="16"
+                                        viewBox="0 0 11 16"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M11 8L0 16V0L11 8Z"
+                                            fill="white"
+                                        />
+                                    </svg>
+                                </a>
+                                <time class="promo__video-timing">0:34</time>
+                            </div>
                         </div>
                     </div>
-                    <div class="reviews__slider-viewport">
-                        <div class="reviews__slider-track"></div>
-                    </div>
-
-                    <div class="reviews__slider-pagination"></div>
-                </div>
-            </div>
-        </section>
-
-        <section class="knowledge">
-            <div class="knowledge__wrapper">
-                <div class="knowledge__education">
-                    <div class="knowledge__education-header">
-                        <h2 class="title-h2 education-title">Education</h2>
+                    <div class="promo__content">
                         <a
-                            href="index.html"
-                            class="knowledge__education-link"
+                            href="#"
+                            class="promo__logo"
                         >
-                            All articles
+                            <img
+                                src="/src/img/logo/logo-promo.svg"
+                                alt="logo"
+                            />
                         </a>
+                        <h1 class="promo__title">
+                            Finding a mortgage is so
+                            <span>much more</span>
+                            than
+                            <span>just a rate</span>
+                        </h1>
+                        <p class="text promo__text">
+                            Rates change, but every mortgage journey starts with
+                            a relationship. (Pssst...it’s not just about
+                            clicking a button)
+                        </p>
+                        <hr class="divider divider__703 promo__divider" />
+                        <div class="promo__cta">
+                            <div class="promo__cta-text">
+                                Let us help you create your mortgage journey
+                            </div>
+                            <div class="promo__buttons cta__buttons">
+                                <%-include('./src/templates/cta-buttons.html')
+                                %>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="team"
+                id="teachers"
+            >
+                <h2 class="title-h2 team__title">
+                    Getting a mortgage funded takes a village.
+                </h2>
+                <h3 class="team__subtitle">
+                    Well, not quite a village, but two of the villages best
+                    lending heroes!
+                </h3>
+
+                <div class="team__cards"></div>
+            </section>
+            <section
+                class="journey"
+                id="journey"
+            >
+                <h2 class="title-h2 journey__title">
+                    Your mortgage journey is a story...
+                </h2>
+                <h3 class="journey__subtitle">
+                    It’s not just about clicking a button.
+                </h3>
+                <div class="journey__wrapper">
+                    <div class="journey__timeline">
+                        <%-include('./src/templates/timeline.html') %>
+                    </div>
+                    <div class="journey__steps">
+                        <%-include('./src/templates/step-card.html') %>
+                        <%-include('./src/templates/step-card.html') %>
+                        <%-include('./src/templates/step-card.html') %>
+                    </div>
+                    <div class="journey__video">
+                        <div class="journey__video-item">
+                            <%- include('./src/templates/video.html') %>
+                        </div>
+                        <div class="journey__video-item">
+                            <%- include('./src/templates/video.html') %>
+                        </div>
+                        <div class="journey__video-item">
+                            <%- include('./src/templates/video.html') %>
+                        </div>
+                    </div>
+                </div>
+                <div class="journey__widget">
+                    <div class="journey__widget-body">
+                        <div class="journey__widget-content">
+                            <img
+                                src="/src/img/icons/right-quote.svg"
+                                alt="right-quote"
+                                class="journey__widget-icon"
+                            />
+                            <blockquote class="journey__widget-text">
+                                A mortgage isn't just about a rate. It's about
+                                building a strategy to help you leverage your
+                                wealth.
+                            </blockquote>
+                        </div>
+                        <div class="journey__widget-author">
+                            <img
+                                src="/src/img/justin-widget.png"
+                                alt="Justin - Mortgage Expert"
+                                class="journey__widget-photo"
+                            />
+                            <div class="journey__widget-name">Justin</div>
+                        </div>
                     </div>
 
-                    <div class="knowledge__education-articles">
-                        <a href="#article-1">
-                            <%-include('./src/templates/article-card.html') %>
-                        </a>
-                        <a href="#article-2">
-                            <%-include('./src/templates/article-card.html') %>
-                        </a>
-                        <a href="#article-3">
-                            <%-include('./src/templates/article-card.html') %>
-                        </a>
+                    <hr class="divider divider__277 journey__divider" />
+
+                    <div class="journey__widget-action">
+                        <div class="journey__widget-question">
+                            Have a question?
+                        </div>
+                        <button
+                            type="button"
+                            class="journey__widget-btn btn-blue"
+                        >
+                            Let’s talk
+                        </button>
                     </div>
                 </div>
-                <div class="knowledge__resources">
-                    <%-include('./src/templates/resources.html') %>
+            </section>
+
+            <section
+                class="reviews"
+                id="customers"
+            >
+                <h2 class="title-h2 reviews__title">What our customers say</h2>
+
+                <div class="reviews__wrapper">
+                    <div class="reviews__rating">
+                        <h3 class="reviews__subtitle">
+                            Truly reviews from our clients
+                        </h3>
+                    </div>
+                    <div class="reviews__slider">
+                        <div class="reviews__slider-controls">
+                            <div class="reviews__slider-counter">
+                                01
+                                <span>/10</span>
+                            </div>
+
+                            <div class="reviews__slider-nav">
+                                <button
+                                    class="reviews__slider-btn reviews__slider-btn--prev btn-play btn-play--white"
+                                    aria-label="Previous review"
+                                >
+                                    <svg
+                                        width="16"
+                                        height="16"
+                                        viewBox="0 0 16 16"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M15 8L1 8"
+                                            stroke="#196884"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                        <path
+                                            d="M8 15L1 8L8 1"
+                                            stroke="#196884"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </button>
+                                <button
+                                    class="reviews__slider-btn reviews__slider-btn--next btn-play btn-play--white"
+                                    aria-label="Next review"
+                                >
+                                    <svg
+                                        width="16"
+                                        height="16"
+                                        viewBox="0 0 16 16"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                    >
+                                        <path
+                                            d="M1 8H15"
+                                            stroke="#196884"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                        <path
+                                            d="M8 1L15 8L8 15"
+                                            stroke="#196884"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="reviews__slider-viewport">
+                            <div class="reviews__slider-track"></div>
+                        </div>
+
+                        <div class="reviews__slider-pagination"></div>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+
+            <section class="knowledge">
+                <div class="knowledge__wrapper">
+                    <div class="knowledge__education">
+                        <div class="knowledge__education-header">
+                            <h2 class="title-h2 education-title">Education</h2>
+                            <a
+                                href="index.html"
+                                class="knowledge__education-link"
+                            >
+                                All articles
+                            </a>
+                        </div>
+
+                        <div class="knowledge__education-articles">
+                            <a href="#article-1">
+                                <%-include('./src/templates/article-card.html')
+                                %>
+                            </a>
+                            <a href="#article-2">
+                                <%-include('./src/templates/article-card.html')
+                                %>
+                            </a>
+                            <a href="#article-3">
+                                <%-include('./src/templates/article-card.html')
+                                %>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="knowledge__resources">
+                        <%-include('./src/templates/resources.html') %>
+                    </div>
+                </div>
+            </section>
+        </main>
         <%-include('./src/templates/footer.html') %>
     </body>
     <script

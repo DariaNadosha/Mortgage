@@ -3,75 +3,82 @@
     <%-include('./src/templates/head.html') %>
 
     <body>
-        <section class="ebook__promo">
-            <div class="ebook__promo-wrapper">
-                <div class="ebook__promo-info">
-                    <%-include('./src/templates/menu.html') %>
-                    <a
-                        href="index.html"
-                        class="ebook__promo-logo"
-                    >
-                        <img
-                            src="/src/img/logo/logo-promo.svg"
-                            alt="logo"
-                        />
-                    </a>
-                </div>
-                <div class="ebook__promo-main">
-                    <div class="ebook__promo-content">
-                        <h1 class="ebook__promo-title">
-                            9 Things You Must Know About Buying Your First Home
-                        </h1>
-                        <div class="ebook__promo-name">Scott Johnson</div>
+        <main>
+            <section class="ebook__promo">
+                <div class="ebook__promo-wrapper">
+                    <div class="ebook__promo-info">
+                        <%-include('./src/templates/menu.html') %>
+                        <a
+                            href="index.html"
+                            class="ebook__promo-logo"
+                        >
+                            <img
+                                src="/src/img/logo/logo-promo.svg"
+                                alt="logo"
+                            />
+                        </a>
                     </div>
+                    <div class="ebook__promo-main">
+                        <div class="ebook__promo-content">
+                            <h1 class="ebook__promo-title">
+                                9 Things You Must Know About Buying Your First
+                                Home
+                            </h1>
+                            <div class="ebook__promo-name">Scott Johnson</div>
+                        </div>
 
-                    <div class="ebook__promo-download">
-                        <div>PDF</div>
-                        <div>ePUB</div>
+                        <div class="ebook__promo-download">
+                            <div>PDF</div>
+                            <div>ePUB</div>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        <section class="ebook__about">
-            <div class="ebook__about-wrapper">
-                <img
-                    src="/src/img/ebook-book.svg"
-                    alt="book"
-                    class="ebook__about-img"
-                />
-                <div class="ebook__about-info">
-                    <h3 class="title-h3 ebook__about-title">About the book</h3>
-                    <div class="text ebook__about-text">
-                        So you’re about to get into the world of homeownership.
-                        It’s okay...everyone feels lost during this process, but
-                        the more preparation you do upfront, the smoother your
-                        journey will be.
+            </section>
+            <section class="ebook__about">
+                <div class="ebook__about-wrapper">
+                    <img
+                        src="/src/img/ebook-book.svg"
+                        alt="book"
+                        class="ebook__about-img"
+                    />
+                    <div class="ebook__about-info">
+                        <h3 class="title-h3 ebook__about-title">
+                            About the book
+                        </h3>
+                        <div class="text ebook__about-text">
+                            So you’re about to get into the world of
+                            homeownership. It’s okay...everyone feels lost
+                            during this process, but the more preparation you do
+                            upfront, the smoother your journey will be.
+                        </div>
+                        <%- include('./src/templates/email-form.html', {
+                        extraClass: 'ebook__about-form', buttonText: `Get the
+                        eBook` }) %>
                     </div>
-                    <%- include('./src/templates/email-form.html', { extraClass:
-                    'ebook__about-form', buttonText: 'Get the eBook' }) %>
                 </div>
-            </div>
-        </section>
-        <section class="ebook__report">
-            <div class="ebook__report-wrapper">
-                <h2 class="title-h2">What’s in the report</h2>
-                <div class="ebook__report-items">
-                    <%- include('./src/templates/feature.html') %> <%-
-                    include('./src/templates/feature.html') %> <%-
-                    include('./src/templates/feature.html') %>
+            </section>
+            <section class="ebook__report">
+                <div class="ebook__report-wrapper">
+                    <h2 class="title-h2">What’s in the report</h2>
+                    <div class="ebook__report-items">
+                        <%- include('./src/templates/feature.html') %> <%-
+                        include('./src/templates/feature.html') %> <%-
+                        include('./src/templates/feature.html') %>
+                    </div>
                 </div>
-            </div>
-        </section>
-        <section class="ebook__author">
-            <h2 class="title-h2">About author</h2>
-            <div class="ebook__author-card">
-                <%-include('./src/templates/card.html', { modifier:
-                'card--horizontal', imageSrc: '/src/img/justin-horizontal.png'
-                }) %> <%-include('./src/templates/card.html', { modifier: '',
-                imageSrc: '/src/img/justin.png' }) %>
-            </div>
-        </section>
-        <%- include('./src/templates/cta.html') %>
+            </section>
+            <section class="ebook__author">
+                <h2 class="title-h2">About author</h2>
+                <div class="ebook__author-card">
+                    <%-include('./src/templates/card.html', { modifier:
+                    'card--horizontal', imageSrc:
+                    '/src/img/justin-horizontal.png' }) %>
+                    <%-include('./src/templates/card.html', { modifier: '',
+                    imageSrc: '/src/img/justin.png' }) %>
+                </div>
+            </section>
+            <%- include('./src/templates/cta.html') %>
+        </main>
         <%-include('./src/templates/footer.html') %>
     </body>
 </html>

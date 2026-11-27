@@ -2,122 +2,124 @@
 <html lang="en">
     <%-include('./src/templates/head.html') %>
     <body>
-        <section class="blog__promo">
-            <div class="blog__promo-wrapper">
-                <div class="blog__promo-info">
-                    <%-include('./src/templates/menu.html') %>
-                    <a
-                        href="index.html"
-                        class="blog__promo-logo"
-                    >
+        <main>
+            <section class="blog__promo">
+                <div class="blog__promo-wrapper">
+                    <div class="blog__promo-info">
+                        <%-include('./src/templates/menu.html') %>
+                        <a
+                            href="index.html"
+                            class="blog__promo-logo"
+                        >
+                            <img
+                                src="/src/img/logo/logo-promo.svg"
+                                alt="logo"
+                            />
+                        </a>
+                    </div>
+                    <div class="blog__promo-video">
                         <img
-                            src="/src/img/logo/logo-promo.svg"
-                            alt="logo"
+                            src="/src/img/blog-promo.png"
+                            alt="blog-promo"
                         />
+                    </div>
+                </div>
+            </section>
+            <section class="blog__video">
+                <div class="blog__video-grid">
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                    <div class="blog__video-item">
+                        <%- include('./src/templates/video.html') %>
+                    </div>
+                </div>
+            </section>
+            <section class="blog__resources">
+                <%-include('./src/templates/resources.html') %>
+            </section>
+            <section class="blog__education">
+                <h2 class="title-h2 blog__education-title">Education</h2>
+
+                <div class="blog__education-grid">
+                    <a
+                        href="#article-1"
+                        class="blog__article blog__article--large blog__article--left"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-2"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+
+                    <a
+                        href="#article-3"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-4"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-5"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+
+                    <a
+                        href="#article-6"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-7"
+                        class="blog__article blog__article--large blog__article--right"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+
+                    <a
+                        href="#article-8"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-9"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
+                    </a>
+                    <a
+                        href="#article-10"
+                        class="blog__article"
+                    >
+                        <%-include('./src/templates/article-card.html') %>
                     </a>
                 </div>
-                <div class="blog__promo-video">
-                    <img
-                        src="/src/img/blog-promo.png"
-                        alt="blog-promo"
-                    />
-                </div>
-            </div>
-        </section>
-        <section class="blog__video">
-            <div class="blog__video-grid">
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-                <div class="blog__video-item">
-                    <%- include('./src/templates/video.html') %>
-                </div>
-            </div>
-        </section>
-        <section class="blog__resources">
-            <%-include('./src/templates/resources.html') %>
-        </section>
-        <section class="blog__education">
-            <h2 class="title-h2 blog__education-title">Education</h2>
-
-            <div class="blog__education-grid">
-                <a
-                    href="#article-1"
-                    class="blog__article blog__article--large blog__article--left"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-2"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-
-                <a
-                    href="#article-3"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-4"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-5"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-
-                <a
-                    href="#article-6"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-7"
-                    class="blog__article blog__article--large blog__article--right"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-
-                <a
-                    href="#article-8"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-9"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-                <a
-                    href="#article-10"
-                    class="blog__article"
-                >
-                    <%-include('./src/templates/article-card.html') %>
-                </a>
-            </div>
-        </section>
+            </section>
+        </main>
         <%-include('./src/templates/footer.html') %>
     </body>
 </html>
