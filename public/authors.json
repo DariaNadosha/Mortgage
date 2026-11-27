@@ -4,15 +4,15 @@
         "role": "The master mind",
         "bio": "Rates change, but every mortgage journey starts with a relationship. (Pssst...it’s not just about clicking a button)",
         "meetText": "Meet Justin",
-        "photoHorizontal": "/src/img/justin-horizontal.png",
-        "photoVertical": "/src/img/justin.png"
+        "photoHorizontal": "/img/justin-horizontal.png",
+        "photoVertical": "/img/justin.png"
     },
     "scott": {
         "name": "Scott",
         "role": "The educator",
         "bio": "Rates change, but every mortgage journey starts with a relationship. (Pssst...it’s not just about clicking a button)",
         "meetText": "Meet Scott",
-        "photoHorizontal": "/src/img/scott.png",
-        "photoVertical": "/src/img/scott.png"
+        "photoHorizontal": "/img/scott.png",
+        "photoVertical": "/img/scott.png"
     }
 }

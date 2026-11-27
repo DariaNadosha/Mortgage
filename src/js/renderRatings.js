@@ -10,7 +10,7 @@ const ratingsData = [
         platform: "Zillow",
         rating: 4,
         reviewsCount: 22,
-        icon: "/src/img/icons/zillow-rating.svg",
+        icon: "/img/icons/zillow-rating.svg",
     },
 ];
 

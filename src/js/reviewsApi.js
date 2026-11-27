@@ -41,11 +41,8 @@ export async function fetchReviews() {
             "Marketing Lead",
             "Developer",
         ];
-        const photos = ["/src/img/emily.png", "/src/img/michael.png"];
-        const sources = [
-            "/src/img/icons/google.svg",
-            "/src/img/icons/zillow.svg",
-        ];
+        const photos = ["/img/emily.png", "/img/michael.png"];
+        const sources = ["/img/icons/google.svg", "/img/icons/zillow.svg"];
 
         return data.comments.map((item, index) => ({
             city: cities[index % cities.length],

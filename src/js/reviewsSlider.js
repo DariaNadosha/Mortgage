@@ -43,7 +43,7 @@ export async function initReviewsSlider() {
     <hr class="divider divider__415 slider-card__divider" />
     <div class="slider-card__content">
         <img
-            src="/src/img/icons/left-quote.svg"
+            src="/img/icons/left-quote.svg"
             alt="left-quote"
             class="slider-card__quote-icon"
         />
